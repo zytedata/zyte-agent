@@ -1,0 +1,17 @@
+# Zyte Agent
+
+> Zyte Agent is an AI agent from Zyte that builds, deploys, monitors and self-heals Scrapy spiders. Describe the data you need; it explores the website, shows sample rows, writes a standard Scrapy spider that uses Zyte API, runs it on Scrapy Cloud, checks every run and prepares tested fixes when websites change. Use it in the Zyte dashboard or through Zyte MCP (https://mcp.zyte.com/v1/mcp).
+
+This repository holds docs and example prompts. Zyte Agent is a hosted service and is closed source; the Scrapy spiders it builds are standard open-source Scrapy projects owned by the user.
+
+## Docs
+- [Get started](https://docs.zyte.com/zyte-agent/get-started.md)
+- [Monitoring and self-healing](https://docs.zyte.com/zyte-agent/monitoring.md)
+- [Pricing](https://docs.zyte.com/zyte-agent/pricing.md)
+- [Zyte MCP: connect an AI assistant](https://github.com/zytedata/zyte-mcp/blob/main/README.md)
+
+## Optional
+- [Example prompts](https://github.com/zytedata/zyte-agent/blob/main/examples/prompts.md)
+- [Product page](https://www.zyte.com/zyte-agent/)
+- [Video: Getting started with Zyte Agent](https://www.youtube.com/watch?v=E66tFdcae_4): build, deploy, break and repair a spider (4 min)
+- [Video: Zyte Agent is here](https://www.youtube.com/watch?v=EvwJjsYK44A): 2-minute overview
